@@ -1,0 +1,202 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  background: rgba(20, 20, 20, 0.6);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  height: 100%;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  border-color: var(--primary);
+  box-shadow: 0 20px 40px rgba(227, 27, 35, 0.15);
+  background: rgba(25, 25, 25, 0.8);
+}
+
+.tag {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  font-size: 10px;
+  font-weight: 800;
+  text-transform: uppercase;
+  border-radius: 4px;
+}
+
+.tagDot {
+  width: 6px;
+  height: 6px;
+  background-color: var(--primary);
+  border-radius: 50%;
+  box-shadow: 0 0 8px var(--primary);
+  animation: pulse 1.5s infinite;
+}
+
+.wishlistBtn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 10;
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #fff;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  opacity: 0;
+  transform: scale(0.8);
+}
+
+.card:hover .wishlistBtn {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.wishlistBtn:hover {
+  background: var(--primary);
+  border-color: var(--primary);
+  transform: scale(1.1);
+}
+
+.imageWrapper {
+  height: 220px;
+  background: radial-gradient(circle at center, #222, #000);
+  position: relative;
+  overflow: hidden;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  mix-blend-mode: screen;
+}
+
+.card:hover .image {
+  transform: scale(1.1) rotate(-1deg);
+}
+
+.content {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  border-top: 1px solid var(--border);
+}
+
+.meta {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.metaItem {
+  font-size: 9px;
+  font-weight: 900;
+  color: var(--muted-foreground);
+  border: 1px solid var(--border);
+  padding: 4px 10px;
+  border-radius: 4px;
+  letter-spacing: 1px;
+}
+
+.title {
+  font-size: 16px;
+  font-weight: 800;
+  margin: 0 0 24px 0;
+  line-height: 1.3;
+  color: #fff;
+  letter-spacing: -0.02em;
+}
+
+.details {
+  margin-bottom: 24px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+}
+
+.auctionInfo, .buyInfo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.tradeInfo, .soldInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.label {
+  font-size: 9px;
+  text-transform: uppercase;
+  color: var(--muted-foreground);
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  margin-bottom: 4px;
+}
+
+.value {
+  font-size: 22px;
+  font-weight: 950;
+  color: #fff;
+  letter-spacing: -1px;
+}
+
+.valueRed {
+  font-size: 14px;
+  font-weight: 900;
+  color: var(--primary);
+  font-family: var(--font-geist-mono);
+}
+
+.valueBold {
+  font-size: 14px;
+  font-weight: 800;
+  color: #fff;
+  text-transform: uppercase;
+}
+
+.valueGray {
+  font-size: 22px;
+  font-weight: 950;
+  color: var(--muted-foreground);
+  text-decoration: line-through;
+  opacity: 0.5;
+}
+
+.actions {
+  margin-top: auto;
+}
+
+.buttonGroup {
+  display: flex;
+  gap: 12px;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.3); opacity: 0.7; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@media (max-width: 768px) {
+  .wishlistBtn { opacity: 1; transform: scale(1); }
+}

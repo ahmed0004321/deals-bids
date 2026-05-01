@@ -1,0 +1,122 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #000;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.8s ease;
+}
+
+.fadeOut {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.logoContainer {
+  position: relative;
+  width: 200px;
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.logoGlow {
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  background-color: rgba(255, 0, 0, 0.3);
+  filter: blur(40px);
+  border-radius: 50%;
+  animation: pulse 2s infinite ease-in-out;
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); opacity: 0.3; }
+  50% { transform: scale(1.4); opacity: 0.5; }
+}
+
+.dcLogo {
+  position: relative;
+  z-index: 2;
+  font-size: 80px;
+  font-weight: 950;
+  font-style: italic;
+  color: #fff;
+  display: flex;
+  align-items: center;
+}
+
+.dcText {
+  letter-spacing: -0.05em;
+  transform: skew(-10deg);
+}
+
+.slashes {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(25deg);
+  display: flex;
+  gap: 12px;
+}
+
+.slash {
+  width: 2px;
+  height: 120px;
+  background-color: #CC0000;
+  box-shadow: 0 0 10px rgba(204, 0, 0, 0.8);
+}
+
+.title {
+  color: #fff;
+  font-size: 32px;
+  font-weight: 400;
+  letter-spacing: 0.8em;
+  padding-left: 0.8em; /* Offset for spacing */
+  margin-bottom: 24px;
+  animation: fadeInDown 1.5s ease;
+}
+
+.slogan {
+  color: var(--secondary, #FFD200);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.3em;
+  animation: fadeInUp 2s ease;
+}
+
+.skipBtn {
+  position: absolute;
+  bottom: 40px;
+  right: 40px;
+  background: transparent;
+  border: none;
+  color: #333;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.skipBtn:hover {
+  color: #fff;
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}

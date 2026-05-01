@@ -1,0 +1,478 @@
+.main {
+  min-height: 100vh;
+  background-color: var(--background);
+  color: #fff;
+}
+
+/* Hero Section */
+.hero {
+  position: relative;
+  height: 95vh;
+  min-height: 800px;
+  background-image: url('/images/hero.png');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  padding: 0 80px;
+}
+
+.heroOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(90deg, rgba(0,0,0,0.95) 0%, rgba(0,0,0,0.2) 100%);
+}
+
+.heroHeader {
+  position: relative;
+  z-index: 10;
+  max-width: 900px;
+}
+
+.premiumBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: var(--primary);
+  margin-bottom: 40px;
+}
+
+.liveDot {
+  width: 8px;
+  height: 8px;
+  background-color: var(--primary);
+  border-radius: 50%;
+  box-shadow: 0 0 10px var(--primary);
+  animation: pulse 1.5s infinite;
+}
+
+.heroTitle {
+  font-size: clamp(60px, 10vw, 120px);
+  font-weight: 950;
+  line-height: 0.85;
+  margin-bottom: 32px;
+  letter-spacing: -4px;
+}
+
+.heroTitleRed {
+  color: var(--primary);
+}
+
+.heroSubtitle {
+  font-size: 18px;
+  color: rgba(255, 255, 255, 0.6);
+  margin-bottom: 48px;
+  max-width: 500px;
+  line-height: 1.6;
+}
+
+.heroActions {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 80px;
+}
+
+.heroStats {
+  display: flex;
+  gap: 48px;
+  padding-top: 48px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.hStatLabel {
+  font-size: 10px;
+  font-weight: 800;
+  color: var(--muted-foreground);
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+.hStatValue {
+  font-size: 32px;
+  font-weight: 950;
+  letter-spacing: -1px;
+}
+
+/* Sections General */
+.section {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 120px 24px;
+}
+
+.sectionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 60px;
+}
+
+.sectionPreTitle {
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  color: var(--muted-foreground);
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.redSlash {
+  color: var(--primary);
+  font-size: 16px;
+}
+
+.sectionTitle {
+  font-size: clamp(32px, 4vw, 48px);
+  font-weight: 950;
+  letter-spacing: -2px;
+  margin-bottom: 16px;
+}
+
+.sectionSubtitle {
+  font-size: 15px;
+  color: var(--muted-foreground);
+  max-width: 600px;
+  line-height: 1.6;
+}
+
+.viewAll {
+  color: var(--primary);
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.viewAll:hover {
+  gap: 12px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+/* Feature Grid */
+.featureGrid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 20px;
+  margin-top: 60px;
+}
+
+.featureCard {
+  background: #0d0d0d;
+  border: 1px solid var(--border);
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+}
+
+.featureCard:hover {
+  border-color: var(--primary);
+  background: #111;
+}
+
+.featureLabel {
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  color: var(--muted-foreground);
+  margin-bottom: 32px;
+}
+
+.featureTitle {
+  font-size: 24px;
+  font-weight: 950;
+  letter-spacing: -1px;
+  line-height: 1.2;
+  margin-bottom: 24px;
+}
+
+.featureStats {
+  margin-top: auto;
+  display: flex;
+  gap: 40px;
+}
+
+.fStatValue {
+  font-size: 24px;
+  font-weight: 950;
+  margin-bottom: 4px;
+}
+
+.fStatLabel {
+  font-size: 9px;
+  font-weight: 800;
+  color: var(--muted-foreground);
+  letter-spacing: 1px;
+}
+
+.featureIcon {
+  color: var(--primary);
+  margin-bottom: 24px;
+}
+
+.featureText {
+  color: var(--muted-foreground);
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.featureLink {
+  margin-top: auto;
+  font-size: 10px;
+  font-weight: 900;
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  letter-spacing: 1px;
+}
+
+/* Garage Grid */
+.garageGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.garageCard {
+  background: #0a0a0a;
+  border: 1px solid var(--border);
+  padding: 32px;
+}
+
+.garageInfo {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.garageAvatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 4px;
+}
+
+.garageName {
+  font-size: 18px;
+  font-weight: 900;
+}
+
+.garageMeta {
+  font-size: 11px;
+  color: var(--muted-foreground);
+  margin-top: 4px;
+}
+
+.garageText {
+  font-size: 13px;
+  color: var(--muted-foreground);
+  line-height: 1.7;
+  margin-bottom: 32px;
+}
+
+.garageActions {
+  display: flex;
+  gap: 12px;
+}
+
+/* Journal Grid */
+.journalGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.journalCard {
+  cursor: pointer;
+}
+
+.journalImg {
+  height: 240px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 4px;
+  margin-bottom: 24px;
+  transition: transform 0.5s ease;
+}
+
+.journalCard:hover .journalImg {
+  transform: scale(1.02);
+}
+
+.journalTag {
+  font-size: 9px;
+  font-weight: 900;
+  color: var(--primary);
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.journalTitle {
+  font-size: 18px;
+  font-weight: 900;
+  line-height: 1.3;
+  margin-bottom: 12px;
+}
+
+.journalText {
+  font-size: 13px;
+  color: var(--muted-foreground);
+  line-height: 1.6;
+}
+
+/* CTA Banner */
+.ctaBanner {
+  background: #e31b23;
+  padding: 80px 100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1400px;
+  margin: 0 auto 120px;
+}
+
+.ctaPre {
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: rgba(255,255,255,0.8);
+}
+
+.ctaTitle {
+  font-size: 48px;
+  font-weight: 950;
+  line-height: 0.9;
+  letter-spacing: -2px;
+}
+
+.ctaText {
+  font-size: 15px;
+  margin-top: 24px;
+  color: rgba(255,255,255,0.8);
+}
+
+.ctaActions {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 300px;
+}
+
+/* Footer Section */
+.footer {
+  background: #050505;
+  border-top: 1px solid var(--border);
+  padding: 80px 0;
+}
+
+.footerContainer {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr 1fr;
+  gap: 60px;
+  padding: 0 24px;
+}
+
+.footerLogo {
+  font-size: 24px;
+  font-weight: 950;
+  margin-bottom: 24px;
+}
+
+.footerLogo span {
+  color: var(--primary);
+}
+
+.footerText {
+  color: var(--muted-foreground);
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 40px;
+  max-width: 250px;
+}
+
+.copyright {
+  font-size: 11px;
+  color: #333;
+}
+
+.footerHeading {
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  margin-bottom: 32px;
+  color: #fff;
+}
+
+.footerLinks {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.footerLinks a {
+  font-size: 13px;
+  color: var(--muted-foreground);
+  transition: color 0.2s ease;
+}
+
+.footerLinks a:hover {
+  color: var(--primary);
+}
+
+.footerTerms {
+  max-width: 1400px;
+  margin: 60px auto 0;
+  padding: 32px 24px 0;
+  border-top: 1px solid rgba(255,255,255,0.05);
+  font-size: 11px;
+  color: #333;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.3); opacity: 0.6; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@media (max-width: 1200px) {
+  .grid { grid-template-columns: repeat(2, 1fr); }
+  .featureGrid { grid-template-columns: 1fr; }
+  .garageGrid { grid-template-columns: repeat(2, 1fr); }
+  .journalGrid { grid-template-columns: repeat(2, 1fr); }
+  .footerContainer { grid-template-columns: 1fr 1fr; gap: 40px; }
+  .hero { padding: 0 40px; }
+  .ctaBanner { flex-direction: column; padding: 60px; gap: 40px; text-align: center; }
+  .ctaTitle { font-size: 36px; }
+}
+
+@media (max-width: 768px) {
+  .grid, .garageGrid, .journalGrid { grid-template-columns: 1fr; }
+  .heroTitle { font-size: 60px; }
+  .heroStats { flex-wrap: wrap; gap: 24px; }
+  .ctaBanner { padding: 40px 24px; }
+}
